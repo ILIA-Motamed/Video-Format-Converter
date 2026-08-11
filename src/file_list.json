@@ -1,0 +1,308 @@
+{
+    "MainFolder": [
+        {
+            "filename": "AppScalingFix",
+            "size_bytes": 543,
+            "size_kb": 0.53
+        },
+        {
+            "filename": "FileChecker.py",
+            "size_bytes": 8392,
+            "size_kb": 8.2
+        },
+        {
+            "filename": "FileListMaker.py",
+            "size_bytes": 7530,
+            "size_kb": 7.35
+        },
+        {
+            "filename": "FuncS.py",
+            "size_bytes": 1615,
+            "size_kb": 1.58
+        },
+        {
+            "filename": "GetVideoInfo.py",
+            "size_bytes": 14766,
+            "size_kb": 14.42
+        },
+        {
+            "filename": "InfoWindow.py",
+            "size_bytes": 5583,
+            "size_kb": 5.45
+        },
+        {
+            "filename": "Launcher.py",
+            "size_bytes": 13284,
+            "size_kb": 12.97
+        },
+        {
+            "filename": "ShowCode.py",
+            "size_bytes": 1894,
+            "size_kb": 1.85
+        },
+        {
+            "filename": "SummaryWindow.py",
+            "size_bytes": 22415,
+            "size_kb": 21.89
+        },
+        {
+            "filename": "VarS.py",
+            "size_bytes": 401,
+            "size_kb": 0.39
+        },
+        {
+            "filename": "file_list.json",
+            "size_bytes": 7657,
+            "size_kb": 7.47
+        },
+        {
+            "filename": "main.py",
+            "size_bytes": 26525,
+            "size_kb": 25.9
+        },
+        {
+            "filename": "requirements.txt",
+            "size_bytes": 135,
+            "size_kb": 0.13
+        }
+    ],
+    "icons": [
+        {
+            "filename": "Display.png",
+            "size_bytes": 21502,
+            "size_kb": 21.0
+        },
+        {
+            "filename": "DisplayX.png",
+            "size_bytes": 11077,
+            "size_kb": 10.82
+        },
+        {
+            "filename": "DisplayZ.png",
+            "size_bytes": 13462,
+            "size_kb": 13.15
+        },
+        {
+            "filename": "Google-Drive.png",
+            "size_bytes": 9471,
+            "size_kb": 9.25
+        },
+        {
+            "filename": "Internet.png",
+            "size_bytes": 15776,
+            "size_kb": 15.41
+        },
+        {
+            "filename": "code.png",
+            "size_bytes": 13568,
+            "size_kb": 13.25
+        },
+        {
+            "filename": "code0.png",
+            "size_bytes": 5704,
+            "size_kb": 5.57
+        },
+        {
+            "filename": "convert.png",
+            "size_bytes": 15251,
+            "size_kb": 14.89
+        },
+        {
+            "filename": "convert0.png",
+            "size_bytes": 6429,
+            "size_kb": 6.28
+        },
+        {
+            "filename": "date.png",
+            "size_bytes": 13266,
+            "size_kb": 12.96
+        },
+        {
+            "filename": "devloper.png",
+            "size_bytes": 22066,
+            "size_kb": 21.55
+        },
+        {
+            "filename": "email.png",
+            "size_bytes": 10224,
+            "size_kb": 9.98
+        },
+        {
+            "filename": "engine.png",
+            "size_bytes": 10512,
+            "size_kb": 10.27
+        },
+        {
+            "filename": "error.png",
+            "size_bytes": 31959,
+            "size_kb": 31.21
+        },
+        {
+            "filename": "file.png",
+            "size_bytes": 15588,
+            "size_kb": 15.22
+        },
+        {
+            "filename": "file0.png",
+            "size_bytes": 6148,
+            "size_kb": 6.0
+        },
+        {
+            "filename": "folder.png",
+            "size_bytes": 13091,
+            "size_kb": 12.78
+        },
+        {
+            "filename": "folder0.png",
+            "size_bytes": 5774,
+            "size_kb": 5.64
+        },
+        {
+            "filename": "github.png",
+            "size_bytes": 28039,
+            "size_kb": 27.38
+        },
+        {
+            "filename": "icon.png",
+            "size_bytes": 14615,
+            "size_kb": 14.27
+        },
+        {
+            "filename": "iconX.png",
+            "size_bytes": 24560,
+            "size_kb": 23.98
+        },
+        {
+            "filename": "info.png",
+            "size_bytes": 12830,
+            "size_kb": 12.53
+        },
+        {
+            "filename": "info0.png",
+            "size_bytes": 6240,
+            "size_kb": 6.09
+        },
+        {
+            "filename": "internet-web-browser.png",
+            "size_bytes": 14702,
+            "size_kb": 14.36
+        },
+        {
+            "filename": "system-file-manager.png",
+            "size_bytes": 16552,
+            "size_kb": 16.16
+        },
+        {
+            "filename": "system-search.png",
+            "size_bytes": 16570,
+            "size_kb": 16.18
+        },
+        {
+            "filename": "user.png",
+            "size_bytes": 16812,
+            "size_kb": 16.42
+        },
+        {
+            "filename": "utilities-terminal.png",
+            "size_bytes": 6821,
+            "size_kb": 6.66
+        },
+        {
+            "filename": "version.png",
+            "size_bytes": 29784,
+            "size_kb": 29.09
+        },
+        {
+            "filename": "view-refresh.png",
+            "size_bytes": 14705,
+            "size_kb": 14.36
+        }
+    ],
+    "icons\\ICO": [
+        {
+            "filename": "Display.ico",
+            "size_bytes": 175379,
+            "size_kb": 171.27
+        },
+        {
+            "filename": "DisplayX.ico",
+            "size_bytes": 170312,
+            "size_kb": 166.32
+        },
+        {
+            "filename": "DisplayZ.ico",
+            "size_bytes": 170662,
+            "size_kb": 166.66
+        },
+        {
+            "filename": "convert.ico",
+            "size_bytes": 170552,
+            "size_kb": 166.55
+        },
+        {
+            "filename": "emblem-system.ico",
+            "size_bytes": 77302,
+            "size_kb": 75.49
+        },
+        {
+            "filename": "file.ico",
+            "size_bytes": 170130,
+            "size_kb": 166.14
+        },
+        {
+            "filename": "icon.ico",
+            "size_bytes": 170182,
+            "size_kb": 166.19
+        },
+        {
+            "filename": "iconX.ico",
+            "size_bytes": 176889,
+            "size_kb": 172.74
+        },
+        {
+            "filename": "info.ico",
+            "size_bytes": 170812,
+            "size_kb": 166.81
+        },
+        {
+            "filename": "run.ico",
+            "size_bytes": 26694,
+            "size_kb": 26.07
+        }
+    ],
+    "Update": [
+        {
+            "filename": "123.py",
+            "size_bytes": 94,
+            "size_kb": 0.09
+        },
+        {
+            "filename": "Update.py",
+            "size_bytes": 18325,
+            "size_kb": 17.9
+        },
+        {
+            "filename": "Update_Notification.py",
+            "size_bytes": 8490,
+            "size_kb": 8.29
+        }
+    ],
+    "bin": [
+        {
+            "filename": "__ffmpeg_5-1-2_essentials_build__",
+            "size_bytes": 0,
+            "size_kb": 0.0
+        },
+        {
+            "filename": "ffmpeg.exe",
+            "size_bytes": 78925824,
+            "size_kb": 77076.0
+        },
+        {
+            "filename": "ffprobe.exe",
+            "size_bytes": 78828544,
+            "size_kb": 76981.0
+        }
+    ]
+}
+

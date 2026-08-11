@@ -1,0 +1,17 @@
+100%
+
+
+
+
+
+<>========================================================================================================<>
+
+NOTE:
+
+This is a helper file to adjust the program window scale
+The value can be between 80% and 200%
+According to the dimensions of your screen, put the appropriate value in the first line of this file.
+If this file is not present or the value is unknown, the default value is set.
+Default: 100%
+
+<>=========================================================================================================<>

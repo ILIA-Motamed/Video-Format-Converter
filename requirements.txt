@@ -1,0 +1,13 @@
+tkinter 
+CTkTreeview
+CTkMessagebox 
+customtkinter
+PIL
+re
+subprocess
+os
+threading  
+time
+jdatetime
+importlib.util
+colorama
