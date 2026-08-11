@@ -15,7 +15,7 @@ A Python tool for changing video parameters using FFmpeg.
 
 ## Installation
 ```bash
-git clone https://github.com/your-username/Video-Format-Converter.git
+git clone https://github.com/ILIA-Motamed/Video-Format-Converter.git
 cd Video-Format-Converter
 pip install -r requirements.txt
 python src/main.py
