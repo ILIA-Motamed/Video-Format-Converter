@@ -39,7 +39,7 @@ def build_ffmpeg_command(inputFilePath, outputFolderPath, outputFileName,
                          output_videoCodec, output_videoPreset,
                          output_audioBitrate, output_audioSampleRate,
                          output_audioChannels, output_audioCodec,
-                         ffmpegPath="Engine/bin/ffmpeg.exe"):
+                         ffmpegPath="bin/ffmpeg.exe"):
     # ساخت مسیر کامل خروجی
     # outputFilePath = os.path.join(outputFolderPath, f"{outputFileName}.{output_videoFormat.lower()}")
     outputFilePath = f"{outputFolderPath}/{outputFileName}.{output_videoFormat.lower()}"
@@ -329,13 +329,13 @@ def show_Summary_Window(OutputInfo, InputInfo):
             ("   Video Bitrate:  ", 3), ("   Video Resolution:  ", 4),
             ("   Video Framerate:  ", 5), ("   Video Codec:  ", 6),
             ("   Audio Bitrate:  ", 7), ("   Audio Sample Rate:  ", 8),
-            ("   Audio Channels:  ", 9), ("   Audio Codec:  ", 10),
-            ("   File Size:  ", 11)
+            ("   Audio Channels:  ", 9), ("   Audio Codec:  ", 10)
+        
         ]
         for text, row in labels:
-            CTkLabel(Converting_Info, text=text, font=('Arial', 15, 'bold'),
-                     anchor='w', width=0, fg_color='#F8FF70')\
-                .grid(row=row, column=1, sticky="nsew", padx=(10,1), pady=1)
+            CTkLabel(Converting_Info, text=text, font=('Arial', 15, 'bold'),anchor='w', width=0, fg_color='#F8FF70').grid(row=row, column=1, sticky="nsew", padx=(10,1), pady=1)
+            
+        CTkLabel(Converting_Info, text="   File Size:  ", font=('Arial', 15, 'bold'),anchor='w', width=0, fg_color='#F8FF70').grid(row=11, column=1, sticky="nsew", padx=(10,1), pady=10)
 
         # ویجت‌های ورودی (ستون دوم)
         I_FilePath = CTkTextbox(Converting_Info, font=('Consolas', 15), width=500, height=80,
