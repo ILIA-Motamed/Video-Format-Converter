@@ -36,6 +36,7 @@ python src/main.py
   <td align="center" width="70%" hight="100%"><img src="Screenshots/Converting_Window.png" alt="Converting_Window"><br><b>Converting Window</b><br></td>
 </tr>
 </table>
+
 ## Third-Party Licenses
 
 This project includes the following third-party tools:
